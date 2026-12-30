@@ -2,14 +2,17 @@
 <!-- END doctoc -->
 
 # BTI
-<h1>Physics behind</h1>
-<p1>The gate oxide forms trap with minority charge carrier when it remains on for prolonged periods under high temperature</p1>
-<p1>As a result the threshold voltage Vt changes</p1>
-<p1>for PMOS- NBTI</p1>
-<p1>for NMOS- PBTI</p1>
+<h1>1.  Physics behind</h1>
+<p1><tab>The gate oxide forms trap with minority charge carrier when it remains on for prolonged periods under high temperature/tab></p1>
+<p1><tab>As a result the threshold voltage Vt changes</tab></p1>
+<p1><tab>for PMOS- NBTI</tab></p1>
+<p1><tab>for NMOS- PBTI</tab></p1>
 
-<h1>Mitigation steps</h1>
-<li><tab><h2>1)Keep the transistor in cut off mode when off/h2></tab></li>
-<li><tab><h2>2)Keep the transistor on-off cycle balanced so that there is recovery</h2></tab></li>
-<li><tab><h2>3)Prevent junction temperature rise</h2></tab></li>
+<h1>2.  Mitigation steps</h1>
+<li><tab><h3>2.1 Keep the transistor in cut off mode when off</h3></tab></li>
+<li><tab><h3>2.2 Keep the transistor on-off cycle balanced so that there is recovery</h3></tab></li>
+<li><tab><h3>2.3 Prevent junction temperature rise</h3></tab></li>
 
+<h1>3. BTI Detection</h1>
+<li><tab><h3>3.1 Ring Oscillator deviation (RO) </h3></tab></li>
+<li><tab><h3>3.2 Canary / Slack-Monitoring Flip-Flops </h3></tab></li>
