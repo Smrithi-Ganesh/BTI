@@ -1,5 +1,4 @@
-<!-- START doctoc -->
-<!-- END doctoc -->
+
 
 # BTI
 <h1>Physics behind</h1>
