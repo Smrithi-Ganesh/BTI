@@ -3,7 +3,7 @@
 
 # BTI
 <h1>1.  Physics behind</h1>
-<p1><tab>The gate oxide forms trap with minority charge carrier when it remains on for prolonged periods under high temperature/tab></p1>
+<p1><tab>The gate oxide forms trap with minority charge carrier when it remains on for prolonged periods under high temperature</tab></p1>
 <p1><tab>As a result the threshold voltage Vt changes</tab></p1>
 <p1><tab>for PMOS- NBTI</tab></p1>
 <p1><tab>for NMOS- PBTI</tab></p1>
