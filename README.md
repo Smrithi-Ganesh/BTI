@@ -16,3 +16,7 @@
 <h1>3. BTI Detection</h1>
 <li><tab><h3>3.1 Ring Oscillator deviation (RO) </h3></tab></li>
 <li><tab><h3>3.2 Canary / Slack-Monitoring Flip-Flops </h3></tab></li>
+
+<h1>4.  Testing</h1>
+<tab><li>what is burn-in</li></tab>
+<tab><p1>burn-in test is a reliability screening process that accelerates the failure mechanisms behind early field failures ("infant mortality") by stressing integrated circuits under elevated operating temperatures and voltages</p1></tab>
