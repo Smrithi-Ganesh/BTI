@@ -18,5 +18,6 @@
 <li><tab><h3>3.2 Canary / Slack-Monitoring Flip-Flops </h3></tab></li>
 
 <h1>4.  Testing</h1>
-<tab><li>what is burn-in</li></tab>
+<tab><h3>what is burn-in</h3></tab>
 <tab><p1>burn-in test is a reliability screening process that accelerates the failure mechanisms behind early field failures ("infant mortality") by stressing integrated circuits under elevated operating temperatures and voltages</p1></tab>
+<tab><p1>In short, most production test steps verify whether a chip works right now (functionality and performance), whereas burn-in tries to predict and force failures in chips that work now but would die early later./p1></tab>
